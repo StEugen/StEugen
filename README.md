@@ -4,7 +4,6 @@
 - devOps =)
 - <404/>
  
-<404/> team site: https://404-3r7b.onrender.com
 
 My stack: <br>
 
