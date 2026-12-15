@@ -1,4 +1,4 @@
-# ![Stephen · StEugen](assets/terminal.gif)
+# ![Stephen · StEugen — DeadRoots, different roots, shared direction](assets/deadroots.gif)
 
 I’m a DevSecOps and security engineer, the founder of **DeadRoots**, and a philosopher in practice. **People won’t be alone** is the idea behind my work. I build tools that let people and AI work side by side, with people responsible for the decisions they make together.
 
