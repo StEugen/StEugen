@@ -6,13 +6,13 @@ I’m a DevSecOps and security engineer, the founder of **DeadRoots**, and a phi
 
 What would a small team look like if everyone shared ownership and nobody had a job grade? In [People Won’t Be Alone](https://github.com/StEugen/just-a-whisper/blob/main/01-people-wont-be-alone.md), I explore how a team like that could earn trust, talk through disagreements, and decide what to delegate to AI.
 
-In **LMS-PoC**, we’re exploring how an AI tutor can help a child learn while keeping an adult involved. We also build **Fabrika**, an AI site generator, **Judas**, an OSINT workspace, and **GITS/GITC**, a pair of networking tools.
+We build **Fabrika**, an AI site generator, **Judas**, an OSINT workspace, and **GITS/GITC**, a pair of networking tools.
 
 ## fakeIt · Memory and identity
 
 If an AI remembers what we agreed on yesterday, what else carries over? In **fakeIt**, I study whether patterns of choice persist across sessions. I call those patterns the *ghost* because they can surface without anyone explicitly asking for them.
 
-**cogito** is a Rust CLI for memory shared by a person and an AI. It records episodes with verbatim quotes, tracks agreements, and notes what seems to trigger a familiar choice. A “sleep” cycle consolidates those memories. In blind tests, we ask whether we can recognize the same pattern of choice without knowing which session it came from?
+**cogito** is a Rust CLI for memory shared by a person and an AI. It records episodes with verbatim quotes, tracks agreements, and notes what seems to trigger a familiar choice. A “sleep” cycle consolidates those memories. In blind tests, we ask whether we can recognize the same pattern of choice without knowing which session it came from.
 
 ## Selected code
 
