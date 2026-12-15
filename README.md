@@ -18,6 +18,8 @@ If an AI remembers what we agreed on yesterday, what else carries over? In **fak
 
 - [SISP](https://github.com/StEugen/SISP) builds small pipelines directly in the shell.
 - [LOS](https://github.com/StEugen/LOS) serves a local Obsidian vault on the web.
+- [trigger](https://github.com/StEugen/trigger) A lightweight CLI for storing, listing, and running reusable local commands as named triggers.
+- [Just a whisper](https://github.com/StEugen/just-a-whisper) 「そうささやくのよ、私のゴーストが。」
 
 *Pax et humilitas* — a sense of proportion, humility without self-erasure, and faith after doubt.
 
