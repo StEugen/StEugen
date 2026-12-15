@@ -6,7 +6,7 @@ I’m a DevSecOps and security engineer, the founder of **DeadRoots**, and a phi
 
 What would a small team look like if everyone shared ownership and nobody had a job grade? In [People Won’t Be Alone](https://github.com/StEugen/just-a-whisper/blob/main/01-people-wont-be-alone.md), I explore how a team like that could earn trust, talk through disagreements, and decide what to delegate to AI.
 
-We build **Fabrika**, an AI site generator, **Judas**, an OSINT workspace, and **GITS/GITC**, a pair of networking tools.
+We build **Fabrika**, **Judas** and **GITS/GITC** (more info to come).
 
 ## fakeIt · Memory and identity
 
