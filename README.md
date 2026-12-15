@@ -1,33 +1,24 @@
-- 👋 Hi, I’m @StEugen
-- I’m interested in cybersecurity, DevOps ideas, Ai studies, web-programming, IaC ideas and some coding langs (Python, javascript, golang)
-- Fan of Linux
-- devOps =)
-- <404/>
- 
+# Stephen · StEugen
 
-My stack: <br>
+I’m a DevSecOps and security engineer, the founder of **DeadRoots**, and a philosopher in practice. **People won’t be alone** is the idea behind my work. I build tools that let people and AI work side by side, with people responsible for the decisions they make together.
 
-<img title="Docker" alt="Docker" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/docker.svg" />|<img alt="Kubernetes" title="Kubernetes" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/kubernetes.svg">|<img title="Ansible" alt="Ansible" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/ansible.svg">|<img title="Jenkins" alt="Jenkins" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/jenkins.svg">|
-|--|--|--|--|
+## DeadRoots
 
+What would a small team look like if everyone shared ownership and nobody had a job grade? In [People Won’t Be Alone](https://github.com/StEugen/just-a-whisper/blob/main/01-people-wont-be-alone.md), I explore how a team like that could earn trust, talk through disagreements, and decide what to delegate to AI.
 
-<img title="Python" alt="Python" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/python.svg" />|<img alt="Django" title="Django" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/django.svg">|<img alt="Flask" title="Flask" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/flask.svg">|
-|--|--|--|
+We build **Fabrika**, an AI site generator, **Judas**, an OSINT workspace, and **GITS/GITC**, a pair of networking tools.
 
+## fakeIt · Memory and identity
 
-<img alt="JavaScript" title="JavaScript" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/javascript.svg">|<img title="React" alt="React" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/react.svg" />|<img title="ElectronJS" alt="ElectronJS" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/electron.svg">|
-|--|--|--|
+If an AI remembers what we agreed on yesterday, what else carries over? In **fakeIt**, I study whether patterns of choice persist across sessions. I call those patterns the *ghost* because they can surface without anyone explicitly asking for them.
 
-<img title="PostgreSQL" alt="PostgreSQL" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/postgresql.svg">|<img title="Redis" alt="Redis" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/redis.svg" />|
-|--|--|
+**cogito** is a Rust CLI for memory shared by a person and an AI. It records episodes with verbatim quotes, tracks agreements, and notes what seems to trigger a familiar choice. A “sleep” cycle consolidates those memories. In blind tests, we ask whether we can recognize the same pattern of choice without knowing which session it came from.
 
-<img title="Postman" alt="Postman" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/postman.svg" />|<img alt="Git" title="Git" width="40px" src="https://github.com/tomchen/stack-icons/blob/master/logos/git.svg">|
-|--|--|
+## Selected code
 
+- [SISP](https://github.com/StEugen/SISP) builds small pipelines directly in the shell.
+- [LOS](https://github.com/StEugen/LOS) serves a local Obsidian vault on the web.
 
+*Pax et humilitas* — a sense of proportion, humility without self-erasure, and faith after doubt.
 
-<!---
-StEugen/StEugen is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-
+[@StEugen](https://github.com/StEugen) · Linux · Rust · Go · Python · Kubernetes · Ansible
